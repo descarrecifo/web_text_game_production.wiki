@@ -48,5 +48,4 @@ v.0.9
 
 v.1.0
      * basic project
-
-[[C:\Users\Alumne_mati1\Downloads\foto.jpg]]
+![foto](https://user-images.githubusercontent.com/102670040/171397608-1a87114b-c764-4e2f-9121-aca4a005ed41.jpg)
