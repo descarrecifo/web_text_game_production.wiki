@@ -50,5 +50,5 @@ v.1.0
      * basic project
 
 
-![foto](https://user-images.githubusercontent.com/102670040/171397674-e742350a-000b-4f4b-b434-92679ec121b3.jpg)
+
 
