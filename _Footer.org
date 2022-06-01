@@ -5,7 +5,7 @@
             * Object Collections,Stream,List,Array[]
      * Wiki and Github
 
-*v.0.1 *
+*v.0.1*
      * Turns
      * Use objects
      * Functional Front
