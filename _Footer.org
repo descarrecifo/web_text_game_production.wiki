@@ -1,4 +1,4 @@
-[[C:\Users\Alumne_mati1\Downloads\foto.jpg]]*Versions:*
+*Versions:*
 
 *v.0.0*
      * Refactor with object Collections
