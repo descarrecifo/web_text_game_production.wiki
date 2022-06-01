@@ -47,6 +47,6 @@ v.0.9
      * FrontEnd
 
 v.1.0
-     * Game basic fuctional
+     * basic project
 
 
