@@ -47,7 +47,7 @@ v.0.9
      * FrontEnd
 
 v.1.0
-     * basic project
+     * Basic project
 
 
 
