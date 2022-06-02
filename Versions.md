@@ -1,7 +1,7 @@
 V 0.0
 * Refactor of original project to Spring Boot using Object Collections
 * Creation of GitHub repositories (Production & Development)
-     * Production Repository: https://github.com/descarrecifo/web_text_game_production.git
+     
 V 0.1
 * Add turn system to combat
 * Add use of objects
