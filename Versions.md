@@ -1,57 +1,38 @@
-v.0.0
+V 0.0
+* Refactor of original project to Spring Boot using Object Collections
+* Creation of GitHub repositories (Production & Development)
 
-    Refactor with object Collections
-        Object Collections,Stream,List,Array[]
-    Wiki and Github
+V 0.1
+* Add turn system to combat
+* Add use of objects
+* Functional Front-End
 
-v.0.1
+V 0.2
+* Add different results to player election (see [Results](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#results))
+* Add first approach to SQL as repository
 
-    Turns
-    Use objects
-    Functional Front
+V 0.3
+* Addition of new attributes (e.g. charisma) and features related to it
+* Basic Front-End
 
-v.0.2
-
-    Results (North,South,East,West)
-    SQL(H2)
-
-v.0.3
-
-    New Attributes (charisma) // Features
-    Basic Front
-
-v.0.4
-
-    Player Statistics
-    FrontEnd (Graph)
+V 0.4
+* Add Player statistics
+* Add statistics Front-End (using graphs)
 
 v.0.5
-
-    SQL(Save Game)
-    Save Front
+* Use SQL to create a saving system
 
 v.0.6
-
-    Missions System
-    BackEnd
-    FrontEnd
-    DataBase
+* Missions System
 
 v.0.7
-
-    SQL Repository
-    NO-SQL DATABASE
-    BackEnd
-    FrontEnd
+* Move SQL Repository to No-SQL DB
 
 v.0.8
+* Translation
 
 v.0.9
-
-    Basic User System
-    BackEnd
-    FrontEnd
+* Basic user system
 
 v.1.0
-
-    Basic project
+* Base project
