@@ -1,4 +1,4 @@
-# (Version 0.0)[https://github.com/descarrecifo/web_text_game_production/commit/784dce194e91c325f658dd3c33aefbb46846f107]
+# [Version 0.0](https://github.com/descarrecifo/web_text_game_production/commit/784dce194e91c325f658dd3c33aefbb46846f107)
 * Refactor of original project to Spring Boot using Object Collections
 * Creation of GitHub repositories (Production & Development)
 
